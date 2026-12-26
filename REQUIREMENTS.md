@@ -25,3 +25,4 @@
 ## How I checked Bob's work
 
 - Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+I checked Bob's PLAN.md against my requirements to confirm that each weak spot had a specific fix mapped in assistant/ while leaving tests/ and assistant/model.py unchanged. I said no to any edits outside the required scope and reviewed the Write File diff carefully before approving each change. When I ran the test suite locally and checked GitHub Actions, all 9 tests passed.
